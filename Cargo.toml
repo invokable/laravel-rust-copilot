@@ -1,0 +1,20 @@
+[package]
+name = "laravel-rust-copilot"
+version = "0.1.0"
+edition = "2024"
+description = "GitHub Copilot AI text provider for Laravel for Rust, built on the official Copilot SDK."
+license = "MIT"
+repository = "https://github.com/invokable/laravel-rust-copilot"
+keywords = ["laravel", "copilot", "ai", "llm"]
+categories = ["web-programming"]
+exclude = [
+    ".github/*",
+]
+
+[dependencies]
+async-trait = "0.1"
+copilot-sdk = "=2.0.16"
+futures-util = "0.3"
+laravel-rust = { version = "0.5.0", default-features = false, features = ["ai"] }
+serde_json = "1"
+tokio = { version = "1", features = ["sync", "time"] }
