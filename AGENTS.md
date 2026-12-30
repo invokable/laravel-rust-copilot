@@ -4,7 +4,8 @@ Laravel for Rust 向けに、公式Copilot SDK（Rust版、`copilot-sdk`）を�
 
 ## まず読むもの
 
-- 公式ドキュメント: [laravel/rust-framework の docs/ai.md](https://github.com/laravel/rust-framework/blob/0.x/docs/ai.md)（`0.x` ブランチ）。プロバイダーの仕組み、モデルティア、ツール、ストリーミングはここが正です。
+- スキル: [.agents/skills/developing-laravel-rust-packages/SKILL.md](.agents/skills/developing-laravel-rust-packages/SKILL.md)。フレームワークAPIを使う前に必ず読み、案内に従って同梱ドキュメント（依存バージョンと一致する公式ガイド一式）を探すこと。依存パッケージのソースコードを直接読むのは、ドキュメントで確認できない場合の最後の手段とする。
+- 主に読むガイド: 同梱ドキュメントの `ai.md`（あわせて `packages.md`、`configuration.md`、`testing.md`）。プロバイダーの仕組み、モデルティア、ツール、ストリーミングはここが正。日本語版は https://kawax.biz/jp/rust/ai 。食い違ったら同梱版が正。
 - Go版リポジトリ: invokable/laravel-go-copilot。設計判断・エラー変換・環境変数名はGo版が完成形の正なので、迷ったらGo版の実装とREADME・AGENTS.mdを確認してください。
 - 既存コード: `src/` 配下（登録・環境変数、テキストプロバイダー実装、SDKラッパー、履歴・ツール変換、エラー変換）。
 
