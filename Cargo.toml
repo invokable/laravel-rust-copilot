@@ -16,6 +16,6 @@ exclude = [
 async-trait = "0.1"
 copilot-sdk = "=2.0.16"
 futures-util = "0.3"
-laravel-rust = { version = "0.5.0", default-features = false, features = ["ai"] }
+laravel-rust = { version = "0.7.0", default-features = false, features = ["ai"] }
 serde_json = "1"
 tokio = { version = "1", features = ["sync", "time"] }

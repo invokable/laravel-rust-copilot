@@ -3,7 +3,7 @@
 GitHub Copilot as an AI text provider for
 [Laravel for Rust](https://laravel.com/rust), built on the
 [official Copilot SDK](https://github.com/microsoft/copilot-sdk) for Rust
-(`copilot-sdk` 2.0.16) against Laravel Rust 0.5.0.
+(`copilot-sdk` 2.0.16) against Laravel Rust 0.7.0.
 Select it with `AI_PROVIDER=copilot` and use the usual Laravel AI API:
 text generation, streaming, and tool calls (executed by the Laravel
 agent loop, not inside the Copilot session).
