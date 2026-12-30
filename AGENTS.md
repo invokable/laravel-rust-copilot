@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Laravel for Rust 向けに、公式Copilot SDK（Rust版、`copilot-sdk`）を基盤としてGitHub CopilotをAIテキストプロバイダーとして登録するcrateです。対象はLaravel Rust 0.5.0で、テキスト生成のみを提供します。Go版（invokable/laravel-go-copilot）が分類まで対応した完成形であり、**設計判断・エラー変換・環境変数名の正はGo版**です。Rust版はGo版に合わせます。
+Laravel for Rust 向けに、公式Copilot SDK（Rust版、`copilot-sdk`）を基盤としてGitHub CopilotをAIテキストプロバイダーとして登録するcrateです。対象はLaravel Rust 0.7.0で、テキスト生成のみを提供します。Go版（invokable/laravel-go-copilot）が分類まで対応した完成形であり、**設計判断・エラー変換・環境変数名の正はGo版**です。Rust版はGo版に合わせます。
 
 ## まず読むもの
 

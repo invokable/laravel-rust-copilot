@@ -127,6 +127,7 @@ fn finish_response(result: RunResult, requested_model: &str) -> StepResponse {
         finish_reason,
         raw_finish_reason: result.finish_raw,
         usage: result.usage,
+        raw_usage: serde_json::Value::Null,
         provider: PROVIDER.to_owned(),
         model: result
             .model
